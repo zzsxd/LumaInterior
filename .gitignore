@@ -1,0 +1,9 @@
+node_modules/
+dist/
+__pycache__/
+*.pyc
+backend/luma.db
+.env
+.DS_Store
+._*
+.venv/
